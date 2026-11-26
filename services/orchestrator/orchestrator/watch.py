@@ -1,6 +1,6 @@
 """Weekly registry watch: does every approved route still exist, and what moved in the market this week?
 
-Run by .github/workflows/registry-watch.yml. Prints a Markdown report; the workflow files it as an issue.
+Was run weekly by a GitHub workflow (removed 26 Nov 2026); run by hand if needed. Prints a Markdown report; the workflow files it as an issue.
 Part 1 needs nothing but the repo. Part 2 asks Claude (with web search) to compare the market against the
 registry and propose rows; it runs only when ANTHROPIC_API_KEY is set. Nothing here changes the registry:
 a human turns proposals into CSV rows, the same way every route was added.
